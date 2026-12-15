@@ -125,6 +125,20 @@ npm install
 npm run dev
 ```
 
+### Frontend validation commands
+
+From the `client/` directory, you can also run:
+
+```bash
+npm run build
+npm run lint
+```
+
+- `npm run build` runs the Vite production build.
+- `npm run lint` runs ESLint against the frontend source.
+
+The frontend package currently does not define a test script, so no automated frontend test command is listed.
+
 ---
 
 ## 🔗 API Endpoints
